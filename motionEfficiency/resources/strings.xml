@@ -1,0 +1,15 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Motion Efficiency</string>
+
+	<string id="avgModeTitle">Avg Mode</string>
+	<string id="avg1Second">Instant</string>
+	<string id="avg3Seconds">3s Avg</string>
+	<string id="avg5Seconds">5s Avg</string>
+	<string id="avg10Seconds">10s Avg</string>
+	<string id="avg30Seconds">30s Avg</string>
+
+	<string id="displayUnitsTitle">Display Units</string>
+	<string id="displayUnits0">Motion Efficiency</string>
+	<string id="displayUnits1">Aero Efficiency</string>
+	<string id="displayUnits2">Power Efficiency</string>
+</strings>

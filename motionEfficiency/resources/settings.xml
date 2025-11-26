@@ -1,0 +1,23 @@
+<resources>
+	<settings>
+
+		<setting propertyKey="@Properties.displayUnits" title="@Strings.displayUnitsTitle">
+			<settingConfig type="list">
+	            <listEntry value="0">@Strings.displayUnits0</listEntry>
+	            <listEntry value="1">@Strings.displayUnits1</listEntry>
+	            <listEntry value="2">@Strings.displayUnits2</listEntry>
+	        </settingConfig>
+		</setting>
+
+		<setting propertyKey="@Properties.avgMode" title="@Strings.avgModeTitle">
+			<settingConfig type="list">
+	            <listEntry value="1">@Strings.avg1Second</listEntry>
+	            <listEntry value="3">@Strings.avg3Seconds</listEntry>
+	            <listEntry value="5">@Strings.avg5Seconds</listEntry>
+	            <listEntry value="10">@Strings.avg10Seconds</listEntry>
+	            <listEntry value="30">@Strings.avg30Seconds</listEntry>
+	        </settingConfig>
+		</setting>
+
+	</settings>
+</resources>
